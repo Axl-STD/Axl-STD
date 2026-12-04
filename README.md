@@ -74,14 +74,6 @@ More work, including design and motion, at **[axl-studio.me](https://axl-studio.
 
 ---
 
-## 📈 Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Axl-STD&theme=transparent&hide_border=true&ring=D97757&fire=D97757&currStreakLabel=D97757" alt="Axl's GitHub contribution streak">
-</p>
-
----
-
 ## 🔗 Find me
 
 <p align="center">
