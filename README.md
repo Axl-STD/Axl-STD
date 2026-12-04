@@ -1,15 +1,21 @@
-
 <p align="center">
   <img src="Comp%201.gif" alt="Axl animated banner" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Axl 👋</h1>
 <p align="center">
-  <strong>Junior Full-Stack Developer · UI & Graphic Designer</strong><br>
-  Guatemala (UTC-6) · Open to remote roles
+  <a href="https://axl-studio.me"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1200&color=D97757&center=true&vCenter=true&width=520&lines=Junior+Full-Stack+Developer;UI+%26+Graphic+Designer;React+%C2%B7+Node.js+%C2%B7+PostgreSQL;Open+to+remote+roles" alt="Junior Full-Stack Developer · UI & Graphic Designer · React, Node.js, PostgreSQL · Open to remote roles"></a><br>
+  Guatemala (UTC-6)
 </p>
 
 I build complete products: the visual identity, the interface, the API and the database behind it. I recently finished my associate degree in Computer Science at Universidad del Valle de Guatemala and an internship migrating Oracle Forms systems to Oracle APEX.
+
+## ⚡ Right now
+
+- 💼 Looking for my first remote role as a junior full-stack developer or UI designer.
+- 🎓 Starting my bachelor's degree at UVG in 2027.
+- 🤖 Building with AI coding agents (Claude Code, Codex, Antigravity) and reviewing what they write.
+- 📫 Reach me at **axelecheverria9215@gmail.com**.
 
 ---
 
@@ -54,6 +60,8 @@ More work, including design and motion, at **[axl-studio.me](https://axl-studio.
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 **Design**<br>
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge)
