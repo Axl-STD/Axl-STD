@@ -23,11 +23,12 @@ I build complete products: the visual identity, the interface, the API and the d
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Manhattan Café**](https://cafe-manhattan-iota.vercel.app) | Team-built café web app: menu, cart, orders, bookings, loyalty points and an admin panel with audit log. I owned the backend and database. | React · TypeScript · Node.js · Express · PostgreSQL |
+| [**Manhattan Café**](https://github.com/Axl-STD/Cafe-Manhattan) | Team-built café web app: menu, cart, orders, bookings, loyalty points and an admin panel with audit log. I owned the backend and database. [Live demo](https://cafe-manhattan-iota.vercel.app) | React · TypeScript · Node.js · Express · PostgreSQL |
 | [**Senha**](https://github.com/Axl-STD/Senha) | Deterministic password manager: derives each password from a master password, a PIN and the site, never stored on a server. Personal project, design included. | Flutter · Dart |
 | [**Red UVC**](https://github.com/Axl-STD/Academic-Project-RedUVC) | Android app where students publish and discover degree projects. Built in a pair: I wrote the whole backend and part of the frontend. | Kotlin · Supabase |
 | [**AniWay**](https://github.com/Axl-STD/AniWay) | Animated stickers for Linux Wayland desktops, with scenes, shortcuts and hardware decoding. | Rust · GTK · mpv |
 | [**Derivando**](https://github.com/Axl-STD/Academic-Project-Derivando) | Android derivative calculator. I extended its symbolic engine to solve more complex derivatives. | Kotlin |
+| [**EcoAprende**](https://github.com/Axl-STD/EcoAprende-Academic-Project) | Educational website on climate change. Team project: I built 100% of the site and integrated the team's charts and videos. | React · TypeScript · Tailwind |
 
 More work, including design and motion, at **[axl-studio.me](https://axl-studio.me)**.
 
@@ -73,6 +74,14 @@ More work, including design and motion, at **[axl-studio.me](https://axl-studio.
 
 ---
 
+## 📈 Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Axl-STD&theme=transparent&hide_border=true&ring=D97757&fire=D97757&currStreakLabel=D97757" alt="Axl's GitHub contribution streak">
+</p>
+
+---
+
 ## 🔗 Find me
 
 <p align="center">
@@ -83,3 +92,4 @@ More work, including design and motion, at **[axl-studio.me](https://axl-studio.
 </p>
 
 <p align="center"><em>Fun fact: I still don't have a favorite color.</em></p>
+
